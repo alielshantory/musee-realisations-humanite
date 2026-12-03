@@ -1,0 +1,14 @@
+{
+  "eval_name": "energy-room-from-scratch",
+  "prompt": "ok robotics and fashion are done, can you do the same for energy now? my teammate has the energy room. get the data, milestones, photos and the forecast stuff ready so they can paste it into claude",
+  "assertions": [
+    "data/energy/series.json holds 1 or 2 global yearly series; each has at least 8 points from 2006-2026 and every point has a source URL",
+    "A reproducible script pipeline/fetch_energy.py exists and regenerates data/energy/series.json",
+    "data/energy/milestones.json has between 8 and 20 milestones from 2006-2026 using the robotics schema, each with a non-empty limits list, a visual_description and status to_check",
+    "No milestone shows an unlicensed photo: every image_file has image_license and image_credit, and none points into reference_only",
+    "pipeline/trends.py has an energy entry in SERIES and LABELS_FR, BETTER_WHEN_LOWER is set correctly for any metric where less is better, and data/energy/trends.json has a yearly curve to 2046",
+    "handoff/energy/1_paste_into_claude.md exists and contains the energy milestones, the trends and the five exhibit slots",
+    "python pipeline/publish_site.py energy --check-only reports no errors",
+    "The final message gives the teammate plain numbered steps (open a new Claude chat, paste the file, attach the photos, save the reply) and mentions what still needs checking"
+  ]
+}

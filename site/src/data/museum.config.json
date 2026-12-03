@@ -1,0 +1,32 @@
+{
+  "title_fr": "Musée des Réalisations de l'Humanité, 2006–2046",
+  "title_en": "Museum of Humanity's Achievements, 2006–2046",
+  "default_lang": "fr",
+  "wings": [
+    { "id": "inventions", "name_fr": "Inventions", "name_en": "Inventions", "rooms": ["mobility", "robotics", "energy"] },
+    { "id": "innovation", "name_fr": "Innovation", "name_en": "Innovation", "rooms": ["fashion"] },
+    { "id": "human-adventure", "name_fr": "L'Aventure humaine", "name_en": "The Human Adventure", "rooms": ["music", "cinema"] },
+    { "id": "beyond", "name_fr": "Au-delà", "name_en": "Beyond", "rooms": ["aerospace", "health"] }
+  ],
+  "rooms": [
+    { "id": "mobility",  "name_fr": "Mobilité",    "name_en": "Mobility",  "wing": "inventions",      "accent": "#3B82F6", "icon": "mobility",  "centerpiece": null, "status": "planned" },
+    { "id": "robotics",  "name_fr": "Robotique",   "name_en": "Robotics",  "wing": "inventions",      "accent": "#00F0FF", "icon": "robotics",  "centerpiece": null, "status": "in_progress" },
+    { "id": "energy",    "name_fr": "Énergie",     "name_en": "Energy",    "wing": "inventions",      "accent": "#84CC16", "icon": "energy",    "centerpiece": null, "status": "planned" },
+    { "id": "fashion",   "name_fr": "Mode",        "name_en": "Fashion",   "wing": "innovation",      "accent": "#FB7185", "icon": "fashion",   "centerpiece": null, "status": "in_progress" },
+    { "id": "music",     "name_fr": "Musique",     "name_en": "Music",     "wing": "human-adventure", "accent": "#A855F7", "icon": "music",     "centerpiece": null, "status": "planned" },
+    { "id": "cinema",    "name_fr": "Cinéma",      "name_en": "Cinema",    "wing": "human-adventure", "accent": "#FFB800", "icon": "cinema",    "centerpiece": null, "status": "planned" },
+    { "id": "aerospace", "name_fr": "Aérospatial", "name_en": "Aerospace", "wing": "beyond",          "accent": "#F59E0B", "icon": "aerospace", "centerpiece": null, "status": "planned" },
+    { "id": "health",    "name_fr": "Santé",       "name_en": "Health",    "wing": "beyond",          "accent": "#10B981", "icon": "health",    "centerpiece": null, "status": "in_progress" }
+  ],
+  "cross_room": [
+    {
+      "id": "exo-wear",
+      "rooms": ["robotics", "fashion"],
+      "title_fr": "Exo-vêtement : le pantalon qui aide à marcher",
+      "title_en": "Exo-wear: the trousers that help you walk",
+      "years": [2036, 2046],
+      "centerpiece": null,
+      "status": "planned"
+    }
+  ]
+}

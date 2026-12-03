@@ -1,0 +1,144 @@
+[
+  {
+    "domain": "fashion",
+    "metric": "global fibre production per year",
+    "entity": "World",
+    "unit": "million tonnes",
+    "points": [
+      {
+        "year": 2005,
+        "value": 72,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "chart label, p.9"
+      },
+      {
+        "year": 2010,
+        "value": 79,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "chart label, p.9"
+      },
+      {
+        "year": 2015,
+        "value": 98,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "chart label, p.9"
+      },
+      {
+        "year": 2016,
+        "value": 99,
+        "source": "https://textileexchange.org/app/uploads/2022/10/Textile-Exchange_PFMR_2022.pdf",
+        "note": "chart label, p.9"
+      },
+      {
+        "year": 2017,
+        "value": 102,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9"
+      },
+      {
+        "year": 2018,
+        "value": 108,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9 (PFMR 2022 said 109)"
+      },
+      {
+        "year": 2019,
+        "value": 110,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9 (PFMR 2022 said 111)"
+      },
+      {
+        "year": 2020,
+        "value": 109,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9, COVID-19 dip"
+      },
+      {
+        "year": 2021,
+        "value": 112,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9 (PFMR 2022 said 113)"
+      },
+      {
+        "year": 2022,
+        "value": 116,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.4 and p.9"
+      },
+      {
+        "year": 2023,
+        "value": 125,
+        "source": "https://www.textileexchange.org/resources/materials-market-report-2025/",
+        "note": "MMR 2025 revised it from 124 in MMR 2024"
+      },
+      {
+        "year": 2024,
+        "value": 132,
+        "source": "https://www.textileexchange.org/resources/materials-market-report-2025/",
+        "note": "record"
+      },
+      {
+        "year": 2025,
+        "value": 139,
+        "source": "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/",
+        "note": "record; from press coverage of MMR 2026 (resource-recycling.com, just-style.com)"
+      }
+    ]
+  },
+  {
+    "domain": "fashion",
+    "metric": "recycled share of global fibre production",
+    "entity": "World",
+    "unit": "%",
+    "points": [
+      {
+        "year": 2016,
+        "value": 6.9,
+        "source": "https://textileexchange.org/app/uploads/2022/10/Textile-Exchange_PFMR_2022.pdf",
+        "note": "p.9 chart"
+      },
+      {
+        "year": 2017,
+        "value": 7.1,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9 chart"
+      },
+      {
+        "year": 2018,
+        "value": 7.2,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9 chart"
+      },
+      {
+        "year": 2019,
+        "value": 7.6,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9 chart"
+      },
+      {
+        "year": 2020,
+        "value": 8.1,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9 chart; PFMR 2022 text: 'increased from 8.1%'"
+      },
+      {
+        "year": 2021,
+        "value": 8.5,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.12 text: 'decreased from 8.5%'"
+      },
+      {
+        "year": 2022,
+        "value": 7.9,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf",
+        "note": "p.9 chart"
+      },
+      {
+        "year": 2024,
+        "value": 7.6,
+        "source": "https://www.textileexchange.org/resources/materials-market-report-2025/",
+        "note": "2023 not clearly published, left out"
+      }
+    ]
+  }
+]

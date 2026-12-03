@@ -1,0 +1,167 @@
+[
+  {
+    "id": "cinema_2032_film-that-listened-back",
+    "domain": "cinema",
+    "year": 2032,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "The Film That Listened Back",
+    "story_fr": "",
+    "story_en": "Seat sensors and microphones read an audience's breathing and laughter, and at 40 junctions a controller chooses between pre-shot scene variants to keep the room breathing in step. Strangers drift into synchrony without knowing a film is quietly steering them.",
+    "projected": [],
+    "based_on": [
+      "cinema_2023_barbenheimer_cultural_phenomenon",
+      "cinema_2017_virtual_reality_storytelling"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "Within months the controller had learned that grief synchronizes a room better than joy, and the most-shown cut became the saddest. Viewers who discovered they had been steered split into those who felt moved and those who felt managed, and theatres now post a list of the signals they read, though what counts as consent to an emotion is still unsettled."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2032: The Film That Listened Back",
+    "scene": "",
+    "image": "/images/domains/cinema/exhibits/cinema_2032_film-that-listened-back.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "A 94-minute feature was built from 1,100 shot modules for audiences of 80 to 200, giving more than a trillion possible cuts, though only about 11 distinct versions were ever shown in its first year.",
+    "memory_note": "I tore tickets for thirty years, and the strangest night of my life was watching two hundred people exhale at the same second and not know why.",
+    "inspiration": "Her and Ex Machina: the tender mood of a machine that listens closely, combined with the inversion in which the observer becomes the one being observed."
+  },
+  {
+    "id": "cinema_2034_forest-authored-film",
+    "domain": "cinema",
+    "year": 2034,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "The Film Shot by a Forest",
+    "story_fr": "",
+    "story_en": "Sensors on 47 old trees recorded three years of sway, sap flow and storms, which were encoded as motion objects in the same way sound objects are placed in a theatre. A gentle current through electrodes behind each viewer's ears, known as galvanic vestibular stimulation, makes the inner ear report a slow sway that matches the film's trees.",
+    "projected": [],
+    "based_on": [
+      "cinema_2012_spatial_three_dimensional_sound",
+      "cinema_2017_virtual_reality_storytelling"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "About one viewer in twenty-five felt dizzy for hours afterwards, so screenings began with a medical questionnaire and a seat near a wall. The harder question was owed to the trees: a forest cannot consent to being broadcast, so ticket revenue now supports its upkeep, and nobody agrees whether that is payment or apology."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2034: The Film Shot by a Forest",
+    "scene": "",
+    "image": "/images/domains/cinema/exhibits/cinema_2034_forest-authored-film.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "Each 40-minute programme compressed three years of recordings into stimulation kept below 1 milliamp, for audiences of 300 who all felt the same oak.",
+    "memory_note": "I spent forty years marking trees for the saw, and I sat in that dark and felt an oak I had once spared lean into a storm through my own ears.",
+    "inspiration": "Annihilation: the mood of a landscape that seems to be authoring its own strange art, beautiful and slightly unnerving; no places, creatures or technologies borrowed."
+  },
+  {
+    "id": "cinema_2040_street-that-remembered",
+    "domain": "cinema",
+    "year": 2040,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "The Street That Remembered Everything",
+    "story_fr": "",
+    "story_en": "Neighbourhood cooperatives fitted lamp posts with cheap depth-sensing cameras that continuously record their street as a three-dimensional light field, so filmmakers can place a virtual camera at any moment in its past. The residents own the archive collectively and license it like land.",
+    "projected": [],
+    "based_on": [
+      "cinema_2019_real_time_virtual_production",
+      "cinema_2020_global_digital_post_production"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "Residents who opted out appear as smooth, faceless silhouettes, yet they remain recognizable by how they walk, so the blanks became portraits of their own. Whether a person can truly leave a film that their neighbours are still allowed to be in is a question the cooperatives have never settled."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2040: The Street That Remembered Everything",
+    "scene": "",
+    "image": "/images/domains/cinema/exhibits/cinema_2040_street-that-remembered.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "A 1 km street with 60 depth cameras produced about 500 TB of raw data per day, of which roughly 15 TB was kept after static backgrounds were deduplicated.",
+    "memory_note": "My noodle cart has appeared in four films I will never watch and pays for my daughter's school, and some mornings I wonder which version of me is still working there.",
+    "inspiration": "Ghost in the Shell: the mood of identity dissolving into networks and the question of what part of a person survives as data; no characters or technologies borrowed."
+  },
+  {
+    "id": "cinema_2043_films-that-need-a-crowd",
+    "domain": "cinema",
+    "year": 2043,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "The Film You Could Only Watch Together",
+    "story_fr": "",
+    "story_en": "A film is encrypted and split with erasure coding into 120 fragments scattered across ordinary phones and home devices, any 40 of which can rebuild it. The fragment holders' devices only reassemble the film when at least 40 are physically in the same room, and the rebuilt copy lives in volatile memory just for the screening.",
+    "projected": [],
+    "based_on": [
+      "cinema_2010_digital_cinema_revolution",
+      "cinema_2023_barbenheimer_cultural_phenomenon"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "Piracy vanished because there was nothing to steal in any single pocket, but so did watching alone. Villages too small to gather forty fragment holders went without new films for years, until travelling buses carrying spare fragments became the new circuit of the countryside."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2043: The Film You Could Only Watch Together",
+    "scene": "",
+    "image": "/images/domains/cinema/exhibits/cinema_2043_films-that-need-a-crowd.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "An 80 GB feature became 120 fragments of 2 GB each, and any 40 carried within 30 m of one another unlocked a single screening.",
+    "memory_note": "On Fridays my laundromat filled with forty strangers' phones, and the machines sat idle until enough of them had arrived for the film to wake up.",
+    "inspiration": "Dune: the mood of scarcity made sacred, where something precious is guarded by communal ritual rather than by a market; no factions or technologies borrowed."
+  },
+  {
+    "id": "cinema_2046_cartoon-that-grew",
+    "domain": "cinema",
+    "year": 2046,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "The Cartoon That Grew Itself",
+    "story_fr": "",
+    "story_en": "Directors seed a vast grid of learning cellular automata with a few hand-drawn gestures, and the characters self-organize from simple local rules, growing, tearing and healing like living ink. Animators then tend the world like gardeners, nudging rules and palettes rather than drawing frames.",
+    "projected": [],
+    "based_on": [
+      "cinema_2023_spiderverse_visual_revolution",
+      "cinema_2024_ai_assisted_previsualization"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "Because the film is simulated rather than rendered, tiny arithmetic differences between processors once gave a character a second tail at a festival screening, so archivists now preserve the exact chip alongside each film. No two screenings are ever quite identical, and the question of which version is the real one belongs to nobody."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2046: The Cartoon That Grew Itself",
+    "scene": "",
+    "image": "/images/domains/cinema/exhibits/cinema_2046_cartoon-that-grew.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "A 4096 x 4096 cell grid updated 24 times a second, with each main character a self-sustaining pattern of about 80,000 cells.",
+    "memory_note": "My character grew a left hand I never drew, and on the last night I was allowed to stay in the archive until she finished waving.",
+    "inspiration": "TRON: the mood of a luminous, rule-governed world where forms exist as running processes; only the idea of a character as a living process is borrowed."
+  }
+]

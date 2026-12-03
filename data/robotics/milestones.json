@@ -1,0 +1,692 @@
+[
+  {
+    "id": "rob-2006-nao",
+    "domain": "robotics",
+    "year": 2006,
+    "name": "Nao",
+    "maker": "Aldebaran Robotics (France), later SoftBank Robotics",
+    "theme": "Robots for research and schools",
+    "what_it_does": "Small programmable humanoid used in universities, schools and the RoboCup robot football league",
+    "key_tech": [
+      "25 motorised joints",
+      "cameras and microphones",
+      "speech recognition",
+      "programmable by students"
+    ],
+    "metrics": [
+      {
+        "name": "height",
+        "value": 58,
+        "unit": "cm"
+      },
+      {
+        "name": "joints (DOF)",
+        "value": 25,
+        "unit": "joints"
+      }
+    ],
+    "limits": [
+      "Too small and weak to do useful physical work",
+      "Short battery life",
+      "Expensive for a toy, simple for a worker"
+    ],
+    "impact": "Became the standard humanoid for teaching and research worldwide, and a French robotics success story",
+    "source": "https://en.wikipedia.org/wiki/Nao_(robot)",
+    "wikidata_id": "Q1464170",
+    "visual_description": "Knee-high humanoid (58 cm) in glossy white plastic with red panels on the head, chest, shoulders and feet. Large round head with glowing blue LED eyes; rounded, toy-like proportions and small jointed fingers.",
+    "status": "verified",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Innorobo%202015%20-%20NAO%20%28cropped%29.JPG",
+    "image_file": "images/rob-2006-q1464170.jpg",
+    "image_credit": "Xavier Caré / Wikimedia Commons",
+    "image_license": "CC BY-SA 4.0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Innorobo_2015_-_NAO_(cropped).JPG"
+  },
+  {
+    "id": "rob-2008-ur5",
+    "domain": "robotics",
+    "year": 2008,
+    "name": "UR5 collaborative robot arm",
+    "maker": "Universal Robots (Denmark)",
+    "theme": "Robots leave the cage",
+    "what_it_does": "Light industrial arm that can work next to people without a safety cage",
+    "key_tech": [
+      "force sensing that stops the arm on contact",
+      "programming by moving the arm by hand",
+      "lightweight design"
+    ],
+    "metrics": [
+      {
+        "name": "payload",
+        "value": 5,
+        "unit": "kg"
+      },
+      {
+        "name": "reach",
+        "value": 850,
+        "unit": "mm"
+      }
+    ],
+    "limits": [
+      "Slower and weaker than caged industrial robots",
+      "Only safe for light tasks"
+    ],
+    "impact": "Started the 'cobot' category, bringing robots to small factories that could not afford caged robot cells",
+    "source": "https://en.wikipedia.org/wiki/Universal_Robots",
+    "visual_description": "Slim six-joint robot arm made of brushed-aluminium tubes linked by round grey joint caps with light-blue rings. Bolted to a table or wheeled case, with a tablet-style teaching screen and black cable hoses to its gripper.",
+    "status": "verified",
+    "image_note": "Wikipedia lead image was a logo/chart: add a Commons photo as image_url",
+    "image_url": "https://commons.wikimedia.org/wiki/File:Cobot.jpg",
+    "image_file": "images/rob-2008-ur5.jpg",
+    "image_credit": "GrowSkills Robotics",
+    "image_license": "CC BY-SA 4.0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Cobot.jpg",
+    "reference_images": [
+      "images/reference_only/rob-2008-ur5.png"
+    ],
+    "reference_images_note": "NOT LICENSED: for the dataset only (visual description, image-generation reference). Never show in the museum."
+  },
+  {
+    "id": "rob-2010-ros",
+    "domain": "robotics",
+    "year": 2010,
+    "name": "Robot Operating System (ROS) 1.0",
+    "maker": "Willow Garage (USA), now Open Robotics",
+    "theme": "Open source",
+    "what_it_does": "Free software framework that lets robot builders share code for movement, vision and navigation",
+    "key_tech": [
+      "open-source software",
+      "reusable modules",
+      "simulation tools"
+    ],
+    "metrics": [],
+    "limits": [
+      "Hard to learn",
+      "Not designed for safety-critical commercial products at first"
+    ],
+    "impact": "Labs stopped rewriting the same code; most robotics research and many start-ups now build on ROS",
+    "source": "https://en.wikipedia.org/wiki/Robot_Operating_System",
+    "visual_description": "Not a physical robot: a computer screen showing a 3D view of a robot, its sensor readings as coloured dots and its planned path as arrows.",
+    "status": "verified",
+    "image": "https://commons.wikimedia.org/wiki/File:Cart_pushing_rviz_holonomic.jpg",
+    "image_file": "images/rob-2010-ros.jpg",
+    "image_credit": "Open Source Robotics Foundation",
+    "image_license": "CC BY 3.0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Cart_pushing_rviz_holonomic.jpg"
+  },
+  {
+    "id": "rob-2011-robonaut2",
+    "domain": "robotics",
+    "year": 2011,
+    "name": "Robonaut 2 on the International Space Station",
+    "maker": "NASA and General Motors (USA)",
+    "theme": "Robots in space",
+    "what_it_does": "First humanoid robot in space, built to use the same tools as astronauts",
+    "key_tech": [
+      "dexterous human-like hands",
+      "torso humanoid design",
+      "remote control from Earth"
+    ],
+    "metrics": [
+      {
+        "name": "weight",
+        "value": 150,
+        "unit": "kg"
+      }
+    ],
+    "limits": [
+      "Legs added later never worked reliably",
+      "Sent back to Earth for repairs in 2018"
+    ],
+    "impact": "Showed humanoid robots could work beside astronauts; its hand technology went into GM factory tools",
+    "source": "https://en.wikipedia.org/wiki/Robonaut",
+    "visual_description": "Human-sized torso robot with white padded arms and chest and a gold, visor-like head. Five-fingered hands hold ordinary astronaut tools; NASA and GM logos on the chest; no legs in the first version.",
+    "status": "verified",
+    "image": "https://commons.wikimedia.org/wiki/File:Robonaut_2_working.jpg",
+    "image_file": "images/rob-2011-robonaut2.jpg",
+    "image_credit": "Robert Markowitz",
+    "image_license": "Public domain",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Robonaut_2_working.jpg"
+  },
+  {
+    "id": "rob-2012-kiva",
+    "domain": "robotics",
+    "year": 2012,
+    "name": "Amazon buys Kiva Systems",
+    "maker": "Kiva Systems (USA), now Amazon Robotics",
+    "theme": "Logistics",
+    "what_it_does": "Small orange robots that lift whole warehouse shelves and bring them to human pickers",
+    "key_tech": [
+      "floor barcode navigation",
+      "fleet coordination software",
+      "goods-to-person picking"
+    ],
+    "metrics": [
+      {
+        "name": "acquisition price",
+        "value": 775000000,
+        "unit": "USD"
+      }
+    ],
+    "limits": [
+      "Needs specially designed warehouses",
+      "Humans still do the picking by hand"
+    ],
+    "impact": "Turned warehouses into the biggest market for mobile robots and triggered a race in logistics automation",
+    "source": "https://en.wikipedia.org/wiki/Amazon_Robotics",
+    "visual_description": "Squat, knee-high orange robots shaped like flat round-cornered boxes. They drive under tall blue shelving pods and lift them off the floor, in a warehouse with yellow floor lines and grid markers.",
+    "status": "verified",
+    "reference_images": [
+      "images/reference_only/rob-2012-kiva.png",
+      "images/reference_only/rob-2012-kiva-2.png"
+    ],
+    "reference_images_note": "NOT LICENSED: for the dataset only (visual description, image-generation reference). Never show in the museum."
+  },
+  {
+    "id": "rob-2012-baxter",
+    "domain": "robotics",
+    "year": 2012,
+    "name": "Baxter",
+    "maker": "Rethink Robotics (USA)",
+    "theme": "Cheap cobots",
+    "what_it_does": "Two-armed factory robot with a screen face, taught by demonstration instead of code",
+    "key_tech": [
+      "elastic actuators for safe contact",
+      "teaching by demonstration",
+      "screen with animated eyes"
+    ],
+    "metrics": [
+      {
+        "name": "price",
+        "value": 22000,
+        "unit": "USD"
+      },
+      {
+        "name": "joints per arm",
+        "value": 7,
+        "unit": "joints"
+      }
+    ],
+    "limits": [
+      "Not precise enough for many factory jobs",
+      "Company closed in 2018"
+    ],
+    "impact": "Proved there was demand for cheap, friendly robots, and showed that being friendly is not enough without precision",
+    "source": "https://en.wikipedia.org/wiki/Baxter_(robot)",
+    "visual_description": "Bright red two-armed robot on a black wheeled pedestal. A flat screen acts as its face and shows cartoon eyes; thick red-and-black arms end in simple grippers, working at ordinary workbenches.",
+    "status": "verified",
+    "image": "https://commons.wikimedia.org/wiki/File:Caught_Coding_(9690512888).jpg",
+    "image_file": "images/rob-2012-baxter.jpg",
+    "image_credit": "Steve Jurvetson from Menlo Park, USA",
+    "image_license": "CC BY 2.0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Caught_Coding_(9690512888).jpg"
+  },
+  {
+    "id": "rob-2013-atlas",
+    "domain": "robotics",
+    "year": 2013,
+    "name": "Atlas (hydraulic)",
+    "maker": "Boston Dynamics (USA), funded by DARPA",
+    "theme": "Humanoids",
+    "what_it_does": "Full-size humanoid built for disaster response research",
+    "key_tech": [
+      "hydraulic actuators",
+      "lidar and stereo vision",
+      "dynamic balance control"
+    ],
+    "metrics": [
+      {
+        "name": "height",
+        "value": 1.88,
+        "unit": "m"
+      },
+      {
+        "name": "weight",
+        "value": 150,
+        "unit": "kg"
+      }
+    ],
+    "limits": [
+      "First version needed a power tether",
+      "Slow and very expensive",
+      "Hydraulics leak and are noisy"
+    ],
+    "impact": "Became the reference humanoid; later videos of it running and doing parkour shaped public expectations",
+    "source": "https://en.wikipedia.org/wiki/Atlas_(robot)",
+    "visual_description": "Tall, heavy dark humanoid (1.88 m) with an exposed metal frame, black hydraulic limbs and hoses, a glowing blue chest light and a sensor head with lidar. Industrial look, often hung from a safety rope.",
+    "status": "verified",
+    "image": "https://commons.wikimedia.org/wiki/File:Atlas_during_testing.jpg",
+    "image_file": "images/rob-2013-atlas.jpg",
+    "image_credit": "DARPA",
+    "image_license": "Public domain",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Atlas_during_testing.jpg"
+  },
+  {
+    "id": "rob-2014-pepper",
+    "domain": "robotics",
+    "year": 2014,
+    "name": "Pepper",
+    "maker": "SoftBank Robotics and Aldebaran (Japan / France)",
+    "theme": "Social robots",
+    "what_it_does": "Wheeled humanoid designed to recognise emotions and greet customers in shops and banks",
+    "key_tech": [
+      "emotion recognition from face and voice",
+      "chest tablet",
+      "wheeled base"
+    ],
+    "metrics": [
+      {
+        "name": "height",
+        "value": 1.2,
+        "unit": "m"
+      },
+      {
+        "name": "price in Japan",
+        "value": 198000,
+        "unit": "JPY"
+      }
+    ],
+    "limits": [
+      "Conversations were shallow",
+      "Few useful tasks",
+      "Production paused around 2021"
+    ],
+    "impact": "The first mass-market social robot; its struggles showed that a friendly face needs real usefulness behind it",
+    "source": "https://en.wikipedia.org/wiki/Pepper_(robot)",
+    "visual_description": "White humanoid 1.2 m tall that glides on a rounded wheeled base instead of legs. Smooth glossy plastic, big round head with large dark eyes and blue-lit ears, and a tablet screen on its chest. Child-like and friendly.",
+    "status": "verified",
+    "image": "https://commons.wikimedia.org/wiki/File:SoftBank_pepper.JPG",
+    "image_file": "images/rob-2014-pepper.jpg",
+    "image_credit": "Tokumeigakarinoaoshima",
+    "image_license": "CC0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:SoftBank_pepper.JPG"
+  },
+  {
+    "id": "rob-2015-drc",
+    "domain": "robotics",
+    "year": 2015,
+    "name": "DARPA Robotics Challenge finals",
+    "maker": "DARPA (USA); won by team KAIST (South Korea) with DRC-HUBO",
+    "theme": "Robots in disasters",
+    "what_it_does": "Competition inspired by Fukushima: robots had to drive, open doors, turn valves and climb stairs",
+    "key_tech": [
+      "semi-autonomous control",
+      "humanoid and hybrid wheeled designs",
+      "operation with poor communications"
+    ],
+    "metrics": [
+      {
+        "name": "first prize",
+        "value": 2000000,
+        "unit": "USD"
+      }
+    ],
+    "limits": [
+      "Robots were slow and fell often",
+      "Tasks took close to an hour that a person does in minutes"
+    ],
+    "impact": "Showed honestly how far robots were from human ability; the videos of falling robots became famous",
+    "source": "https://en.wikipedia.org/wiki/DARPA_Robotics_Challenge",
+    "visual_description": "Bulky robots built for disaster zones. Team Tartan Rescue's CHIMP is a squat red humanoid with tank-like tracks on its limbs; other teams used Atlas with black-and-red covers and a cage-like sensor head. Settings: rubble, cinder blocks, ladders, valves.",
+    "status": "verified",
+    "image_note": "Wikipedia lead image was a logo/chart: add a Commons photo as image_url",
+    "image_url": "https://commons.wikimedia.org/wiki/File:Hrs_20150602_SUN_TARTAN_RESCUE_bleachers_web_Team_Tartan_Rescue_and_its_robot_CHIMP_2015.jpg",
+    "image_file": "images/rob-2015-drc.jpg",
+    "image_credit": "DARPA photo",
+    "image_license": "Public domain",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Hrs_20150602_SUN_TARTAN_RESCUE_bleachers_web_Team_Tartan_Rescue_and_its_robot_CHIMP_2015.jpg",
+    "reference_images": [
+      "images/reference_only/rob-2015-drc.png"
+    ],
+    "reference_images_note": "NOT LICENSED: for the dataset only (visual description, image-generation reference). Never show in the museum."
+  },
+  {
+    "id": "rob-2016-sophia",
+    "domain": "robotics",
+    "year": 2016,
+    "name": "Sophia",
+    "maker": "Hanson Robotics (Hong Kong)",
+    "theme": "Hype and public perception",
+    "what_it_does": "Humanoid head and torso with a realistic face, shown at conferences and on TV",
+    "key_tech": [
+      "realistic facial expressions",
+      "scripted and chatbot conversation"
+    ],
+    "metrics": [],
+    "limits": [
+      "Much of its talk was scripted",
+      "Experts criticised it as misleading about AI ability"
+    ],
+    "impact": "Given citizenship by Saudi Arabia in 2017; started a public debate about robot rights and AI hype",
+    "source": "https://en.wikipedia.org/wiki/Sophia_(robot)",
+    "wikidata_id": "Q42330811",
+    "visual_description": "Realistic human face in skin-coloured rubber with expressive eyes and lips. The back of the head is a transparent shell showing the electronics; dressed in clothes, with a camera in the chest.",
+    "status": "verified",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sophia%20at%20the%20AI%20for%20Good%20Global%20Summit%202018%20%2827254369347%29%20%28cropped%29.jpg",
+    "image_file": "images/rob-2016-q42330811.jpg",
+    "image_credit": "ITU Pictures from Geneva, Switzerland",
+    "image_license": "CC BY 2.0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Sophia_at_the_AI_for_Good_Global_Summit_2018_(27254369347)_(cropped).jpg"
+  },
+  {
+    "id": "rob-2019-rubiks-hand",
+    "domain": "robotics",
+    "year": 2019,
+    "name": "Robot hand solves a Rubik's cube",
+    "maker": "OpenAI (USA)",
+    "theme": "Robots that learn",
+    "what_it_does": "A human-like robot hand learned in simulation to solve a Rubik's cube one-handed",
+    "key_tech": [
+      "reinforcement learning",
+      "training in simulation, then transfer to the real hand",
+      "randomised simulations"
+    ],
+    "metrics": [
+      {
+        "name": "success rate",
+        "value": 60,
+        "unit": "%"
+      }
+    ],
+    "limits": [
+      "Failed often on the hardest scrambles",
+      "Huge computing cost",
+      "Research demo, not a product"
+    ],
+    "impact": "Showed that robots can learn skills by practising in simulation instead of being programmed",
+    "source": "https://openai.com/index/solving-rubiks-cube/",
+    "visual_description": "Dark five-fingered robot hand with tendon cables running down the wrist (the Shadow Hand). In OpenAI's experiment it wears coloured tracking markers and turns a Rubik's cube, mounted on a lab rig.",
+    "status": "verified",
+    "image_url": "https://commons.wikimedia.org/wiki/File:Shadow_Hand_Bulb_large.jpg",
+    "image_file": "images/rob-2019-rubiks-hand.jpg",
+    "image_credit": "Richard Greenhill and Hugo Elias (myself) of the Shadow Robot Company",
+    "image_license": "CC BY-SA 3.0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Shadow_Hand_Bulb_large.jpg",
+    "reference_images": [
+      "images/reference_only/rob-2019-rubiks-hand.png"
+    ],
+    "reference_images_note": "NOT LICENSED: for the dataset only (visual description, image-generation reference). Never show in the museum."
+  },
+  {
+    "id": "rob-2020-spot",
+    "domain": "robotics",
+    "year": 2020,
+    "name": "Spot goes on sale",
+    "maker": "Boston Dynamics (USA)",
+    "theme": "Legged robots at work",
+    "what_it_does": "Four-legged robot that inspects factories, power plants and building sites",
+    "key_tech": [
+      "legged locomotion on rough ground",
+      "360° cameras",
+      "add-on arm and sensors"
+    ],
+    "metrics": [
+      {
+        "name": "price",
+        "value": 74500,
+        "unit": "USD"
+      },
+      {
+        "name": "payload",
+        "value": 14,
+        "unit": "kg"
+      },
+      {
+        "name": "battery life",
+        "value": 90,
+        "unit": "minutes"
+      }
+    ],
+    "limits": [
+      "Expensive",
+      "Short battery life",
+      "Mostly inspection, little manipulation"
+    ],
+    "impact": "First legged robot sold commercially at scale; legs moved from research labs to real jobs",
+    "source": "https://bostondynamics.com/products/spot/",
+    "wikidata_id": "Q57334737",
+    "visual_description": "Yellow-and-black four-legged robot the size of a large dog. Boxy body with camera arrays at the front and sides, thin black jointed legs, no head; an optional arm can be mounted on top.",
+    "status": "verified",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Long%20Night%20of%20Research%202026%20Vienna%20%28lnr2026a6503%29%2001.jpg",
+    "image_file": "images/rob-2019-q57334737.jpg",
+    "image_credit": "IAEA Imagebank",
+    "image_license": "CC BY 4.0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Long_Night_of_Research_2026_Vienna_(lnr2026a6503)_01.jpg"
+  },
+  {
+    "id": "rob-2021-ingenuity",
+    "domain": "robotics",
+    "year": 2021,
+    "name": "Ingenuity flies on Mars",
+    "maker": "NASA Jet Propulsion Laboratory (USA)",
+    "theme": "Robots in space",
+    "what_it_does": "Small robotic helicopter: first powered, controlled flight on another planet",
+    "key_tech": [
+      "autonomous flight control",
+      "ultra-light rotors for thin air",
+      "phone-grade processor"
+    ],
+    "metrics": [
+      {
+        "name": "mass",
+        "value": 1.8,
+        "unit": "kg"
+      },
+      {
+        "name": "flights",
+        "value": 72,
+        "unit": "flights"
+      }
+    ],
+    "limits": [
+      "Planned for 5 flights only",
+      "Ended after rotor damage in 2024"
+    ],
+    "impact": "Proved flying robots can explore other planets; links the Robotics and Aerospace rooms",
+    "source": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+    "wikidata_id": "Q48814715",
+    "visual_description": "Tiny helicopter: a small box-shaped body wrapped in silver insulation, two stacked carbon-fibre rotors about 1.2 m across, a solar panel on top and four thin, spindly legs.",
+    "status": "verified",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/PIA23882-MarsHelicopterIngenuity-20200429%20%28trsp%29.png",
+    "image_file": "images/rob-2014-q48814715.png",
+    "image_credit": "NASA/JPL-Caltech",
+    "image_license": "Public domain",
+    "image_page": "https://commons.wikimedia.org/wiki/File:PIA23882-MarsHelicopterIngenuity-20200429_(trsp).png"
+  },
+  {
+    "id": "rob-2022-optimus",
+    "domain": "robotics",
+    "year": 2022,
+    "name": "Tesla Optimus prototype",
+    "maker": "Tesla (USA)",
+    "theme": "The humanoid race",
+    "what_it_does": "General-purpose humanoid aimed at factory work and, later, homes",
+    "key_tech": [
+      "electric actuators",
+      "camera-based vision from Tesla cars",
+      "AI training on video"
+    ],
+    "metrics": [
+      {
+        "name": "target price (company claim)",
+        "value": 20000,
+        "unit": "USD"
+      }
+    ],
+    "limits": [
+      "Early demos were slow or partly remote-controlled",
+      "Price and dates are claims, not facts"
+    ],
+    "impact": "A big carmaker entering humanoids pulled investment into the whole field",
+    "source": "https://en.wikipedia.org/wiki/Optimus_(robot)",
+    "visual_description": "Slim adult-sized humanoid with glossy white and black panels, a black glass-like face plate and exposed joints at the hips and knees. Shown on a pedestal like a product in a car showroom.",
+    "status": "verified",
+    "image": "https://commons.wikimedia.org/wiki/File:Optimus_bot_at_Tesla_showroom_-_20251118_-_01.jpg",
+    "image_file": "images/rob-2022-optimus.jpg",
+    "image_credit": "Sikander",
+    "image_license": "CC BY-SA 4.0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Optimus_bot_at_Tesla_showroom_-_20251118_-_01.jpg"
+  },
+  {
+    "id": "rob-2023-rt2",
+    "domain": "robotics",
+    "year": 2023,
+    "name": "RT-2: robots that understand plain language",
+    "maker": "Google DeepMind (USA / UK)",
+    "theme": "AI brains for robots",
+    "what_it_does": "AI model that turns camera images and spoken instructions directly into robot actions",
+    "key_tech": [
+      "vision-language-action model",
+      "learning from web images and text",
+      "transfer to new objects"
+    ],
+    "metrics": [
+      {
+        "name": "success on new, unseen tasks",
+        "value": 62,
+        "unit": "%"
+      },
+      {
+        "name": "previous model (RT-1) on the same tests",
+        "value": 32,
+        "unit": "%"
+      }
+    ],
+    "limits": [
+      "Slow decisions",
+      "Only simple pick-and-place movements",
+      "Research system"
+    ],
+    "impact": "Started the 'robot foundation model' wave: the same AI behind chatbots now controls robots",
+    "source": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+    "visual_description": "White, rounded one-armed robot with a tall column holding a row of cameras at the top. Its gripper picks small toy animals and everyday objects off a table.",
+    "status": "verified",
+    "reference_images": [
+      "images/reference_only/rob-2023-rt2.png"
+    ],
+    "reference_images_note": "NOT LICENSED: for the dataset only (visual description, image-generation reference). Never show in the museum."
+  },
+  {
+    "id": "rob-2023-digit",
+    "domain": "robotics",
+    "year": 2023,
+    "name": "Amazon tests the Digit humanoid",
+    "maker": "Agility Robotics (USA)",
+    "theme": "Humanoids at work",
+    "what_it_does": "Two-legged robot that moves plastic totes in warehouses",
+    "key_tech": [
+      "bird-like legs",
+      "simple arms for carrying boxes",
+      "fleet management software"
+    ],
+    "metrics": [
+      {
+        "name": "payload",
+        "value": 16,
+        "unit": "kg"
+      }
+    ],
+    "limits": [
+      "Slower than human workers",
+      "Few tasks",
+      "Pilot projects, not mass use"
+    ],
+    "impact": "One of the first humanoids tested in real commercial warehouses",
+    "source": "https://en.wikipedia.org/wiki/Agility_Robotics",
+    "visual_description": "Teal-and-grey two-legged robot with bird-like backward-bending knees and thin legs. Simple arms carry a yellow plastic tote; white rounded head with two square LED eyes. Works in a warehouse beside people.",
+    "status": "verified",
+    "reference_images": [
+      "images/reference_only/rob-2023-digit.png"
+    ],
+    "reference_images_note": "NOT LICENSED: for the dataset only (visual description, image-generation reference). Never show in the museum."
+  },
+  {
+    "id": "rob-2024-electric-atlas",
+    "domain": "robotics",
+    "year": 2024,
+    "name": "Electric Atlas",
+    "maker": "Boston Dynamics (USA)",
+    "theme": "The humanoid race",
+    "what_it_does": "All-electric redesign of Atlas, built for car factories (tested with Hyundai)",
+    "key_tech": [
+      "electric actuators",
+      "joints that rotate beyond human range",
+      "AI-based control"
+    ],
+    "metrics": [],
+    "limits": [
+      "Not yet sold",
+      "Real factory performance still being proven"
+    ],
+    "impact": "The end of hydraulic humanoids: the industry switched to quieter, cheaper electric designs",
+    "source": "https://bostondynamics.com/blog/electric-new-era-for-atlas/",
+    "visual_description": "Sleek grey-and-silver humanoid with smooth covered panels and a machined-aluminium look. Round head with a ring light like a desk lamp; joints that can rotate further than a human's.",
+    "status": "verified",
+    "reference_images": [
+      "images/reference_only/rob-2024-electric-atlas.png"
+    ],
+    "reference_images_note": "NOT LICENSED: for the dataset only (visual description, image-generation reference). Never show in the museum."
+  },
+  {
+    "id": "rob-2024-unitree-g1",
+    "domain": "robotics",
+    "year": 2024,
+    "name": "Unitree G1",
+    "maker": "Unitree Robotics (China)",
+    "theme": "Affordable humanoids",
+    "what_it_does": "Small, low-cost humanoid for research and developers",
+    "key_tech": [
+      "low-cost electric joints",
+      "3D lidar and depth camera",
+      "learning-based walking"
+    ],
+    "metrics": [
+      {
+        "name": "starting price",
+        "value": 16000,
+        "unit": "USD"
+      }
+    ],
+    "limits": [
+      "Limited strength and battery life",
+      "Needs developers to make it useful"
+    ],
+    "impact": "Cut humanoid prices sharply and showed China's lead in robot manufacturing",
+    "source": "https://www.unitree.com/g1",
+    "wikidata_id": "Q140668433",
+    "visual_description": "Small, child-sized grey humanoid with slim metallic limbs, a dark round head with a glowing blue visor band, and the Unitree logo on its chest.",
+    "status": "verified",
+    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Unitree%20G1.jpg",
+    "image_file": "images/rob-2024-q140668433.jpg",
+    "image_credit": "Sayanesy",
+    "image_license": "CC0",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg"
+  },
+  {
+    "id": "rob-2025-figure-03",
+    "domain": "robotics",
+    "year": 2025,
+    "name": "Figure 03",
+    "maker": "Figure AI (USA)",
+    "theme": "Robots come home",
+    "what_it_does": "Humanoid designed for household chores as well as factory work",
+    "key_tech": [
+      "in-house AI model for robot control",
+      "soft fabric covering",
+      "tactile sensors in the hands"
+    ],
+    "metrics": [],
+    "limits": [
+      "Not yet in ordinary homes",
+      "Safety and price for households unproven"
+    ],
+    "impact": "Marks the shift from factory humanoids to robots designed for homes",
+    "source": "https://www.figure.ai/",
+    "wikidata_id": "Q140674084",
+    "visual_description": "Matte dark-grey humanoid with clean panelling and a black glossy face plate (seen on the earlier Figure 02). The maker says Figure 03 adds a soft fabric covering: check against official photos.",
+    "status": "verified",
+    "reference_images": [
+      "images/reference_only/rob-2025-figure-02-design.png"
+    ],
+    "reference_images_note": "NOT LICENSED: for the dataset only (visual description, image-generation reference). Never show in the museum. The photo shows Figure 02 (chest label F.02), the previous model, not Figure 03."
+  }
+]

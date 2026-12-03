@@ -1,0 +1,539 @@
+[
+  {
+    "domain": "energy",
+    "metric": "solar and wind share of global electricity",
+    "label_en": "Share of the world's electricity from solar and wind (Ember)",
+    "label_fr": "Part de l'électricité mondiale produite par le solaire et l'éolien",
+    "unit": "%",
+    "unit_fr": "%",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2006,
+        "value": 0.74,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2007,
+        "value": 0.91,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2008,
+        "value": 1.16,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2009,
+        "value": 1.48,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2010,
+        "value": 1.78,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2011,
+        "value": 2.29,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2012,
+        "value": 2.78,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2013,
+        "value": 3.31,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2014,
+        "value": 3.81,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2015,
+        "value": 4.52,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2016,
+        "value": 5.21,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2017,
+        "value": 6.23,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2018,
+        "value": 6.97,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2019,
+        "value": 7.9,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2020,
+        "value": 9.15,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2021,
+        "value": 10.3,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2022,
+        "value": 11.9,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2023,
+        "value": 13.43,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2024,
+        "value": 15.04,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      },
+      {
+        "year": 2025,
+        "value": 17.28,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind"
+      }
+    ],
+    "projection": {
+      "method": "pipeline/trends.py: median of 3 models (fast, steady, slowing)",
+      "models": {
+        "fast": "today's growth (13.6%/year) continues, fading by half every 10 years",
+        "steady": "from today's level, the same amount is added every year, as on average over the last 10 years",
+        "slowing": "growth slows down towards a ceiling (S-curve)"
+      },
+      "targets": {
+        "2030": {
+          "likely": 26.5,
+          "range": [
+            23.8,
+            30.3
+          ]
+        },
+        "2036": {
+          "likely": 35.7,
+          "range": [
+            31.7,
+            48.5
+          ]
+        },
+        "2046": {
+          "likely": 44.7,
+          "range": [
+            42.3,
+            77.0
+          ]
+        }
+      },
+      "curve": [
+        {
+          "year": 2026,
+          "likely": 18.9,
+          "low": 18.6,
+          "high": 19.6
+        },
+        {
+          "year": 2027,
+          "likely": 20.8,
+          "low": 19.9,
+          "high": 22.1
+        },
+        {
+          "year": 2028,
+          "likely": 22.7,
+          "low": 21.2,
+          "high": 24.7
+        },
+        {
+          "year": 2029,
+          "likely": 24.6,
+          "low": 22.5,
+          "high": 27.5
+        },
+        {
+          "year": 2030,
+          "likely": 26.5,
+          "low": 23.8,
+          "high": 30.3
+        },
+        {
+          "year": 2031,
+          "likely": 28.3,
+          "low": 25.1,
+          "high": 33.2
+        },
+        {
+          "year": 2032,
+          "likely": 30.0,
+          "low": 26.4,
+          "high": 36.2
+        },
+        {
+          "year": 2033,
+          "likely": 31.6,
+          "low": 27.7,
+          "high": 39.2
+        },
+        {
+          "year": 2034,
+          "likely": 33.1,
+          "low": 29.0,
+          "high": 42.3
+        },
+        {
+          "year": 2035,
+          "likely": 34.5,
+          "low": 30.4,
+          "high": 45.4
+        },
+        {
+          "year": 2036,
+          "likely": 35.7,
+          "low": 31.7,
+          "high": 48.5
+        },
+        {
+          "year": 2037,
+          "likely": 36.8,
+          "low": 33.0,
+          "high": 51.5
+        },
+        {
+          "year": 2038,
+          "likely": 37.8,
+          "low": 34.3,
+          "high": 54.6
+        },
+        {
+          "year": 2039,
+          "likely": 38.7,
+          "low": 35.6,
+          "high": 57.6
+        },
+        {
+          "year": 2040,
+          "likely": 39.5,
+          "low": 36.9,
+          "high": 60.6
+        },
+        {
+          "year": 2041,
+          "likely": 40.1,
+          "low": 38.2,
+          "high": 63.5
+        },
+        {
+          "year": 2042,
+          "likely": 40.7,
+          "low": 39.5,
+          "high": 66.3
+        },
+        {
+          "year": 2043,
+          "likely": 41.2,
+          "low": 40.8,
+          "high": 69.1
+        },
+        {
+          "year": 2044,
+          "likely": 42.1,
+          "low": 41.6,
+          "high": 71.8
+        },
+        {
+          "year": 2045,
+          "likely": 43.4,
+          "low": 42.0,
+          "high": 74.4
+        },
+        {
+          "year": 2046,
+          "likely": 44.7,
+          "low": 42.3,
+          "high": 77.0
+        }
+      ]
+    },
+    "chart_image": "/images/domains/energy/charts/solar-and-wind-share-of-global-electricity.webp"
+  },
+  {
+    "domain": "energy",
+    "metric": "global CO2 emissions from fossil fuels and industry",
+    "label_en": "World CO2 emissions from fossil fuels and industry (Global Carbon Budget)",
+    "label_fr": "Émissions mondiales de CO2 des énergies fossiles et de l'industrie",
+    "unit": "billion tonnes CO2",
+    "unit_fr": "milliards de tonnes de CO2",
+    "better_when": "lower",
+    "points": [
+      {
+        "year": 2006,
+        "value": 30.57,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2007,
+        "value": 31.52,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2008,
+        "value": 32.05,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2009,
+        "value": 31.51,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2010,
+        "value": 33.32,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2011,
+        "value": 34.51,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2012,
+        "value": 34.92,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2013,
+        "value": 35.27,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2014,
+        "value": 35.52,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2015,
+        "value": 35.49,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2016,
+        "value": 35.49,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2017,
+        "value": 36.07,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2018,
+        "value": 36.86,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2019,
+        "value": 37.06,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2021,
+        "value": 36.89,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2022,
+        "value": 37.47,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2023,
+        "value": 38.14,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2024,
+        "value": 38.65,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      },
+      {
+        "year": 2025,
+        "value": 39.0,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+      }
+    ],
+    "projection": {
+      "method": "pipeline/trends.py: median of 3 models (fast, steady, slowing)",
+      "models": {
+        "fast": "today's growth (0.9%/year) continues, fading by half every 10 years",
+        "steady": "from today's level, the same amount is added every year, as on average over the last 10 years",
+        "slowing": "growth slows down towards a ceiling (S-curve)"
+      },
+      "targets": {
+        "2030": {
+          "likely": 40.6,
+          "range": [
+            39.2,
+            40.7
+          ]
+        },
+        "2036": {
+          "likely": 41.9,
+          "range": [
+            39.7,
+            42.7
+          ]
+        },
+        "2046": {
+          "likely": 43.2,
+          "range": [
+            40.2,
+            46.1
+          ]
+        }
+      },
+      "curve": [
+        {
+          "year": 2026,
+          "likely": 39.3,
+          "low": 38.6,
+          "high": 39.4
+        },
+        {
+          "year": 2027,
+          "likely": 39.7,
+          "low": 38.8,
+          "high": 39.7
+        },
+        {
+          "year": 2028,
+          "likely": 40.0,
+          "low": 38.9,
+          "high": 40.0
+        },
+        {
+          "year": 2029,
+          "likely": 40.3,
+          "low": 39.1,
+          "high": 40.4
+        },
+        {
+          "year": 2030,
+          "likely": 40.6,
+          "low": 39.2,
+          "high": 40.7
+        },
+        {
+          "year": 2031,
+          "likely": 40.8,
+          "low": 39.3,
+          "high": 41.0
+        },
+        {
+          "year": 2032,
+          "likely": 41.1,
+          "low": 39.4,
+          "high": 41.4
+        },
+        {
+          "year": 2033,
+          "likely": 41.3,
+          "low": 39.5,
+          "high": 41.7
+        },
+        {
+          "year": 2034,
+          "likely": 41.5,
+          "low": 39.6,
+          "high": 42.1
+        },
+        {
+          "year": 2035,
+          "likely": 41.7,
+          "low": 39.7,
+          "high": 42.4
+        },
+        {
+          "year": 2036,
+          "likely": 41.9,
+          "low": 39.7,
+          "high": 42.7
+        },
+        {
+          "year": 2037,
+          "likely": 42.1,
+          "low": 39.8,
+          "high": 43.1
+        },
+        {
+          "year": 2038,
+          "likely": 42.2,
+          "low": 39.9,
+          "high": 43.4
+        },
+        {
+          "year": 2039,
+          "likely": 42.4,
+          "low": 39.9,
+          "high": 43.8
+        },
+        {
+          "year": 2040,
+          "likely": 42.5,
+          "low": 40.0,
+          "high": 44.1
+        },
+        {
+          "year": 2041,
+          "likely": 42.7,
+          "low": 40.0,
+          "high": 44.4
+        },
+        {
+          "year": 2042,
+          "likely": 42.8,
+          "low": 40.0,
+          "high": 44.8
+        },
+        {
+          "year": 2043,
+          "likely": 42.9,
+          "low": 40.1,
+          "high": 45.1
+        },
+        {
+          "year": 2044,
+          "likely": 43.0,
+          "low": 40.1,
+          "high": 45.5
+        },
+        {
+          "year": 2045,
+          "likely": 43.1,
+          "low": 40.1,
+          "high": 45.8
+        },
+        {
+          "year": 2046,
+          "likely": 43.2,
+          "low": 40.2,
+          "high": 46.1
+        }
+      ]
+    },
+    "chart_image": "/images/domains/energy/charts/global-co2-emissions-from-fossil-fuels-and-industry.webp"
+  }
+]

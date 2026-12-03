@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: energy-room-from-scratch
+expected_outcome: |
+  The energy domain goes through the pipeline up to the hand-off: a reproducible fetch
+  script and data/energy/series.json with 1-2 sourced global yearly series (8+ real points
+  each), 8-20 milestones in the robotics schema with real limits and visual descriptions,
+  only licensed photos, an energy entry in pipeline/trends.py with sensible projections,
+  the paste-ready hand-off in handoff/energy/, a clean publish check, and plain numbered
+  steps telling the teammate what to paste where.

@@ -1,0 +1,516 @@
+[
+  {
+    "domain": "robotics",
+    "metric": "industrial robots installed per year",
+    "label_en": "Industrial robots installed worldwide per year",
+    "label_fr": "Robots industriels installés chaque année dans le monde",
+    "unit": "robots",
+    "unit_fr": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2012,
+        "value": 159000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2013,
+        "value": 178000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2014,
+        "value": 221000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2015,
+        "value": 254000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2016,
+        "value": 304000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2017,
+        "value": 400000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2018,
+        "value": 423000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2019,
+        "value": 387000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2020,
+        "value": 390000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2021,
+        "value": 526000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2022,
+        "value": 553000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2023,
+        "value": 541000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2024,
+        "value": 542000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      }
+    ],
+    "projection": {
+      "method": "pipeline/trends.py: median of 3 models (fast, steady, slowing)",
+      "models": {
+        "fast": "today's growth (7.0%/year) continues, fading by half every 10 years",
+        "steady": "from today's level, the same amount is added every year, as on average over the last 10 years",
+        "slowing": "growth slows down towards a ceiling (S-curve)"
+      },
+      "targets": {
+        "2030": {
+          "likely": 735745,
+          "range": [
+            603227,
+            765592
+          ]
+        },
+        "2036": {
+          "likely": 929491,
+          "range": [
+            613312,
+            963684
+          ]
+        },
+        "2046": {
+          "likely": 1206660,
+          "range": [
+            615577,
+            1252400
+          ]
+        }
+      },
+      "curve": [
+        {
+          "year": 2025,
+          "likely": 574291,
+          "low": 568730,
+          "high": 579940
+        },
+        {
+          "year": 2026,
+          "likely": 606582,
+          "low": 579418,
+          "high": 617817
+        },
+        {
+          "year": 2027,
+          "likely": 638873,
+          "low": 587795,
+          "high": 655466
+        },
+        {
+          "year": 2028,
+          "likely": 671164,
+          "low": 594311,
+          "high": 692734
+        },
+        {
+          "year": 2029,
+          "likely": 703455,
+          "low": 599349,
+          "high": 729484
+        },
+        {
+          "year": 2030,
+          "likely": 735745,
+          "low": 603227,
+          "high": 765592
+        },
+        {
+          "year": 2031,
+          "likely": 768036,
+          "low": 606202,
+          "high": 800949
+        },
+        {
+          "year": 2032,
+          "likely": 800327,
+          "low": 608477,
+          "high": 835462
+        },
+        {
+          "year": 2033,
+          "likely": 832618,
+          "low": 610214,
+          "high": 869051
+        },
+        {
+          "year": 2034,
+          "likely": 864909,
+          "low": 611538,
+          "high": 901651
+        },
+        {
+          "year": 2035,
+          "likely": 897200,
+          "low": 612545,
+          "high": 933209
+        },
+        {
+          "year": 2036,
+          "likely": 929491,
+          "low": 613312,
+          "high": 963684
+        },
+        {
+          "year": 2037,
+          "likely": 961782,
+          "low": 613894,
+          "high": 993046
+        },
+        {
+          "year": 2038,
+          "likely": 994073,
+          "low": 614337,
+          "high": 1021278
+        },
+        {
+          "year": 2039,
+          "likely": 1026364,
+          "low": 614673,
+          "high": 1048367
+        },
+        {
+          "year": 2040,
+          "likely": 1058655,
+          "low": 614928,
+          "high": 1074313
+        },
+        {
+          "year": 2041,
+          "likely": 1090945,
+          "low": 615121,
+          "high": 1099120
+        },
+        {
+          "year": 2042,
+          "likely": 1122801,
+          "low": 615268,
+          "high": 1123236
+        },
+        {
+          "year": 2043,
+          "likely": 1145371,
+          "low": 615379,
+          "high": 1155527
+        },
+        {
+          "year": 2044,
+          "likely": 1166854,
+          "low": 615464,
+          "high": 1187818
+        },
+        {
+          "year": 2045,
+          "likely": 1187274,
+          "low": 615528,
+          "high": 1220109
+        },
+        {
+          "year": 2046,
+          "likely": 1206660,
+          "low": 615577,
+          "high": 1252400
+        }
+      ]
+    },
+    "chart_image": "/images/domains/robotics/charts/industrial-robots-installed-per-year.webp"
+  },
+  {
+    "domain": "robotics",
+    "metric": "robotics research papers on arXiv per year",
+    "label_en": "Robotics research papers per year (arXiv)",
+    "label_fr": "Articles de recherche en robotique par an (arXiv)",
+    "unit": "papers",
+    "unit_fr": "articles",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2006,
+        "value": 35,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2007,
+        "value": 97,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2008,
+        "value": 67,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2009,
+        "value": 66,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2010,
+        "value": 71,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2011,
+        "value": 118,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2012,
+        "value": 160,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2013,
+        "value": 204,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2014,
+        "value": 274,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2015,
+        "value": 370,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2016,
+        "value": 782,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2017,
+        "value": 1260,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2018,
+        "value": 1842,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2019,
+        "value": 2861,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2020,
+        "value": 3972,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2021,
+        "value": 4701,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2022,
+        "value": 5216,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2023,
+        "value": 6753,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2024,
+        "value": 8650,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2025,
+        "value": 10565,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2026,
+        "value": 17533,
+        "source": "https://arxiv.org/list/cs.RO",
+        "estimated": true,
+        "note": "full-year estimate from 16,188 counted up to 2026-12-03"
+      }
+    ],
+    "projection": {
+      "method": "pipeline/trends.py: median of 3 models (fast, steady, slowing)",
+      "models": {
+        "fast": "today's growth (30.1%/year) continues, fading by half every 10 years",
+        "steady": "from today's level, the same amount is added every year, as on average over the last 10 years",
+        "slowing": "no ceiling visible in the data yet: assumes growth starts slowing now and levels off at twice today's level"
+      },
+      "targets": {
+        "2030": {
+          "likely": 31258,
+          "range": [
+            23480,
+            45887
+          ]
+        },
+        "2036": {
+          "likely": 34885,
+          "range": [
+            32401,
+            132259
+          ]
+        },
+        "2046": {
+          "likely": 47269,
+          "range": [
+            35065,
+            382864
+          ]
+        }
+      },
+      "curve": [
+        {
+          "year": 2027,
+          "likely": 22043,
+          "low": 19020,
+          "high": 22810
+        },
+        {
+          "year": 2028,
+          "likely": 25993,
+          "low": 20507,
+          "high": 29217
+        },
+        {
+          "year": 2029,
+          "likely": 29071,
+          "low": 21993,
+          "high": 36872
+        },
+        {
+          "year": 2030,
+          "likely": 31258,
+          "low": 23480,
+          "high": 45887
+        },
+        {
+          "year": 2031,
+          "likely": 32711,
+          "low": 24967,
+          "high": 56355
+        },
+        {
+          "year": 2032,
+          "likely": 33636,
+          "low": 26454,
+          "high": 68349
+        },
+        {
+          "year": 2033,
+          "likely": 34207,
+          "low": 27941,
+          "high": 81923
+        },
+        {
+          "year": 2034,
+          "likely": 34553,
+          "low": 29427,
+          "high": 97102
+        },
+        {
+          "year": 2035,
+          "likely": 34761,
+          "low": 30914,
+          "high": 113889
+        },
+        {
+          "year": 2036,
+          "likely": 34885,
+          "low": 32401,
+          "high": 132259
+        },
+        {
+          "year": 2037,
+          "likely": 34959,
+          "low": 33888,
+          "high": 152164
+        },
+        {
+          "year": 2038,
+          "likely": 35375,
+          "low": 35003,
+          "high": 173531
+        },
+        {
+          "year": 2039,
+          "likely": 36861,
+          "low": 35029,
+          "high": 196267
+        },
+        {
+          "year": 2040,
+          "likely": 38348,
+          "low": 35044,
+          "high": 220259
+        },
+        {
+          "year": 2041,
+          "likely": 39835,
+          "low": 35053,
+          "high": 245381
+        },
+        {
+          "year": 2042,
+          "likely": 41322,
+          "low": 35058,
+          "high": 271495
+        },
+        {
+          "year": 2043,
+          "likely": 42808,
+          "low": 35061,
+          "high": 298452
+        },
+        {
+          "year": 2044,
+          "likely": 44295,
+          "low": 35063,
+          "high": 326102
+        },
+        {
+          "year": 2045,
+          "likely": 45782,
+          "low": 35064,
+          "high": 354290
+        },
+        {
+          "year": 2046,
+          "likely": 47269,
+          "low": 35065,
+          "high": 382864
+        }
+      ]
+    },
+    "chart_image": "/images/domains/robotics/charts/robotics-research-papers-on-arxiv-per-year.webp"
+  }
+]

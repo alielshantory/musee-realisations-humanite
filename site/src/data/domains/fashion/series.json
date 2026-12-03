@@ -1,0 +1,455 @@
+[
+  {
+    "domain": "fashion",
+    "metric": "global fibre production per year",
+    "label_en": "Global fibre production per year (Textile Exchange)",
+    "label_fr": "Production mondiale de fibres textiles par an",
+    "unit": "million tonnes",
+    "unit_fr": "millions de tonnes",
+    "better_when": "lower",
+    "points": [
+      {
+        "year": 2005,
+        "value": 72,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2010,
+        "value": 79,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2015,
+        "value": 98,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2016,
+        "value": 99,
+        "source": "https://textileexchange.org/app/uploads/2022/10/Textile-Exchange_PFMR_2022.pdf"
+      },
+      {
+        "year": 2017,
+        "value": 102,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2018,
+        "value": 108,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2019,
+        "value": 110,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2020,
+        "value": 109,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2021,
+        "value": 112,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2022,
+        "value": 116,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2023,
+        "value": 125,
+        "source": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+      },
+      {
+        "year": 2024,
+        "value": 132,
+        "source": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+      },
+      {
+        "year": 2025,
+        "value": 139,
+        "source": "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"
+      }
+    ],
+    "projection": {
+      "method": "pipeline/trends.py: median of 3 models (fast, steady, slowing)",
+      "models": {
+        "fast": "today's growth (5.0%/year) continues, fading by half every 10 years",
+        "steady": "from today's level, the same amount is added every year, as on average over the last 10 years",
+        "slowing": "growth slows down towards a ceiling (S-curve)"
+      },
+      "targets": {
+        "2030": {
+          "likely": 159,
+          "range": [
+            157,
+            172
+          ]
+        },
+        "2036": {
+          "likely": 191,
+          "range": [
+            184,
+            205
+          ]
+        },
+        "2046": {
+          "likely": 244,
+          "range": [
+            225,
+            261
+          ]
+        }
+      },
+      "curve": [
+        {
+          "year": 2026,
+          "likely": 143,
+          "low": 138,
+          "high": 146
+        },
+        {
+          "year": 2027,
+          "likely": 147,
+          "low": 143,
+          "high": 153
+        },
+        {
+          "year": 2028,
+          "likely": 151,
+          "low": 147,
+          "high": 159
+        },
+        {
+          "year": 2029,
+          "likely": 155,
+          "low": 152,
+          "high": 166
+        },
+        {
+          "year": 2030,
+          "likely": 159,
+          "low": 157,
+          "high": 172
+        },
+        {
+          "year": 2031,
+          "likely": 164,
+          "low": 162,
+          "high": 178
+        },
+        {
+          "year": 2032,
+          "likely": 168,
+          "low": 168,
+          "high": 184
+        },
+        {
+          "year": 2033,
+          "likely": 173,
+          "low": 172,
+          "high": 190
+        },
+        {
+          "year": 2034,
+          "likely": 179,
+          "low": 176,
+          "high": 195
+        },
+        {
+          "year": 2035,
+          "likely": 185,
+          "low": 180,
+          "high": 200
+        },
+        {
+          "year": 2036,
+          "likely": 191,
+          "low": 184,
+          "high": 205
+        },
+        {
+          "year": 2037,
+          "likely": 197,
+          "low": 188,
+          "high": 210
+        },
+        {
+          "year": 2038,
+          "likely": 203,
+          "low": 192,
+          "high": 215
+        },
+        {
+          "year": 2039,
+          "likely": 210,
+          "low": 196,
+          "high": 219
+        },
+        {
+          "year": 2040,
+          "likely": 217,
+          "low": 200,
+          "high": 223
+        },
+        {
+          "year": 2041,
+          "likely": 224,
+          "low": 205,
+          "high": 227
+        },
+        {
+          "year": 2042,
+          "likely": 231,
+          "low": 209,
+          "high": 231
+        },
+        {
+          "year": 2043,
+          "likely": 235,
+          "low": 213,
+          "high": 238
+        },
+        {
+          "year": 2044,
+          "likely": 238,
+          "low": 217,
+          "high": 246
+        },
+        {
+          "year": 2045,
+          "likely": 241,
+          "low": 221,
+          "high": 253
+        },
+        {
+          "year": 2046,
+          "likely": 244,
+          "low": 225,
+          "high": 261
+        }
+      ]
+    },
+    "chart_image": "/images/domains/fashion/charts/global-fibre-production-per-year.webp"
+  },
+  {
+    "domain": "fashion",
+    "metric": "recycled share of global fibre production",
+    "label_en": "Share of fibre that is recycled (Textile Exchange)",
+    "label_fr": "Part des fibres recyclées dans la production mondiale",
+    "unit": "%",
+    "unit_fr": "%",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2016,
+        "value": 6.9,
+        "source": "https://textileexchange.org/app/uploads/2022/10/Textile-Exchange_PFMR_2022.pdf"
+      },
+      {
+        "year": 2017,
+        "value": 7.1,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2018,
+        "value": 7.2,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2019,
+        "value": 7.6,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2020,
+        "value": 8.1,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2021,
+        "value": 8.5,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2022,
+        "value": 7.9,
+        "source": "https://textileexchange.org/app/uploads/2023/11/Materials-Market-Report-2023.pdf"
+      },
+      {
+        "year": 2024,
+        "value": 7.6,
+        "source": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+      }
+    ],
+    "projection": {
+      "method": "pipeline/trends.py: median of 3 models (fast, steady, slowing)",
+      "models": {
+        "fast": "today's growth (0.0%/year) continues, fading by half every 10 years",
+        "steady": "from today's level, the same amount is added every year, as on average over the last 8 years",
+        "slowing": "growth slows down towards a ceiling (S-curve)"
+      },
+      "targets": {
+        "2030": {
+          "likely": 8.4,
+          "range": [
+            7.6,
+            8.4
+          ]
+        },
+        "2036": {
+          "likely": 8.5,
+          "range": [
+            7.6,
+            9.2
+          ]
+        },
+        "2046": {
+          "likely": 8.5,
+          "range": [
+            7.6,
+            10.5
+          ]
+        }
+      },
+      "curve": [
+        {
+          "year": 2025,
+          "likely": 7.7,
+          "low": 7.6,
+          "high": 8.3
+        },
+        {
+          "year": 2026,
+          "likely": 7.9,
+          "low": 7.6,
+          "high": 8.3
+        },
+        {
+          "year": 2027,
+          "likely": 8.0,
+          "low": 7.6,
+          "high": 8.4
+        },
+        {
+          "year": 2028,
+          "likely": 8.1,
+          "low": 7.6,
+          "high": 8.4
+        },
+        {
+          "year": 2029,
+          "likely": 8.3,
+          "low": 7.6,
+          "high": 8.4
+        },
+        {
+          "year": 2030,
+          "likely": 8.4,
+          "low": 7.6,
+          "high": 8.4
+        },
+        {
+          "year": 2031,
+          "likely": 8.4,
+          "low": 7.6,
+          "high": 8.5
+        },
+        {
+          "year": 2032,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 8.7
+        },
+        {
+          "year": 2033,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 8.8
+        },
+        {
+          "year": 2034,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 8.9
+        },
+        {
+          "year": 2035,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 9.1
+        },
+        {
+          "year": 2036,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 9.2
+        },
+        {
+          "year": 2037,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 9.3
+        },
+        {
+          "year": 2038,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 9.5
+        },
+        {
+          "year": 2039,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 9.6
+        },
+        {
+          "year": 2040,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 9.7
+        },
+        {
+          "year": 2041,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 9.9
+        },
+        {
+          "year": 2042,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 10.0
+        },
+        {
+          "year": 2043,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 10.1
+        },
+        {
+          "year": 2044,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 10.3
+        },
+        {
+          "year": 2045,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 10.4
+        },
+        {
+          "year": 2046,
+          "likely": 8.5,
+          "low": 7.6,
+          "high": 10.5
+        }
+      ]
+    },
+    "chart_image": "/images/domains/fashion/charts/recycled-share-of-global-fibre-production.webp"
+  }
+]

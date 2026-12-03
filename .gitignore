@@ -1,0 +1,18 @@
+# dependencies and builds
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# local settings
+.claude/settings.local.json
+.env*
+
+# not ours to publish: teammates' raw files, unlicensed photos (reference only), zips
+team-inbox/
+images-sorted/
+**/reference_only/
+data/health/temp_unlicensed/
+handoff/_zips/
+docs/subject/
+*.zip

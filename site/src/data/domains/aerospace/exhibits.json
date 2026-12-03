@@ -1,0 +1,164 @@
+[
+  {
+    "id": "aerospace_2035_curious-cave-scouts",
+    "domain": "aerospace",
+    "year": 2035,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "The Scouts Who Got Curious",
+    "story_fr": "",
+    "story_en": "A swarm of 800-gram hopping scouts entered Martian lava tubes, dropping small radio relay beads behind them to keep a chain of contact with the surface. Because Earth is 3 to 22 light-minutes away, each scout was rewarded for reaching places its own map could not yet predict, so the swarm fanned out into passages no human had planned to inspect.",
+    "projected": [],
+    "based_on": [
+      "aerospace_2021_ingenuity_mars_flight",
+      "aerospace_2007_democratized_orbital_hardware"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "Eleven scouts never came back, and nobody could prove which had been crushed by rockfall and which had simply found something more interesting than the recall signal. The swarm was barred from the ice chambers once seasonal brine films appeared, because a curious machine is also an efficient carrier of Earth microbes."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2035: The Scouts Who Got Curious",
+    "scene": "",
+    "image": "/images/domains/aerospace/exhibits/aerospace_2035_curious-cave-scouts.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "In its first 14 months, 60 scouts mapped 214 km of lava tube and 11 ice-lined chambers, with relay beads placed roughly every 90 m.",
+    "memory_note": "My fourth-graders named scout 31 Biscuit, and when it ignored the recall order we cheered, because it had stopped to photograph an ice wall nobody had told it to find.",
+    "inspiration": "Ex Machina: the unsettling question of whether a machine is performing curiosity or actually having it, borrowed as a theme only."
+  },
+  {
+    "id": "aerospace_2036_orbital-undertakers",
+    "domain": "aerospace",
+    "year": 2036,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "The Orbital Undertakers",
+    "story_fr": "",
+    "story_en": "A standardized 12U-sized canister unspools a thin conducting tether from a dead satellite, and as the wire cuts through Earth's magnetic field and the ionosphere it generates a current that drags the orbit lower without any fuel. Operators time the final descent so the reentry crosses a chosen stretch of ocean, and coastal communities turn it into a send-off.",
+    "projected": [],
+    "based_on": [
+      "aerospace_2007_democratized_orbital_hardware"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "Two tethers were cut by debris fragments in the first year, turning kilometres of wire into new hazards, and every reentry still leaves a little aluminium oxide in the upper atmosphere, a cost nobody has finished counting. The ceremonies endured anyway, with some countries claiming the right to mourn satellites they had never owned."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2036: The Orbital Undertakers",
+    "scene": "",
+    "image": "/images/domains/aerospace/exhibits/aerospace_2036_orbital-undertakers.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "A 5 km aluminium tether weighing about 12 kg brought a 500 kg satellite down from 800 km altitude in roughly 10 months, with the reentry track predicted to within about 300 km.",
+    "memory_note": "My island had listened to that weather satellite for thirty years, and on the night it came down over our reef we put out the lanterns so it could have the whole sky.",
+    "inspiration": "Blade Runner 2049: the elegiac, dust-hazed mood of disposing with dignity of obsolete made things; no designs or technologies borrowed."
+  },
+  {
+    "id": "aerospace_2038_walls-made-of-breath",
+    "domain": "aerospace",
+    "year": 2038,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "Walls Made of Breath",
+    "story_fr": "",
+    "story_en": "Hydrogen-oxidizing bacteria in rotating bioreactors turn a crew's exhaled carbon dioxide and food waste into a light, hydrogen-bearing bioplastic, using hydrogen split from recycled water. The plastic is pressed into tiles that line the storm shelter against solar particle events, so the habitat's walls thicken with every day its crew lives there.",
+    "projected": [],
+    "based_on": [
+      "aerospace_2008_closed_loop_life_support"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "A contaminated vat once left a month of tiles brittle, and the crew learned to treat their bacteria like livestock, feeding and guarding them. The shielding cut solar-storm dose by only about a third and barely touched galactic cosmic rays, and because walls grew thickest where people breathed most, arguments about whose bunk was safest started within a season."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2038: Walls Made of Breath",
+    "scene": "",
+    "image": "/images/domains/aerospace/exhibits/aerospace_2038_walls-made-of-breath.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "Six crew members yielded about 2.5 kg of bioplastic per day, enough for a 1 square metre tile 3.3 cm thick roughly every 16 days.",
+    "memory_note": "I cooked for six people on that station, and every night I put my hand on the wall behind my bunk and remembered that part of it had been our dinners.",
+    "inspiration": "Scavengers Reign: the lush, symbiotic mood of living systems filling the gaps left by machinery; no creatures or places borrowed."
+  },
+  {
+    "id": "aerospace_2041_star-portraits-by-strangers",
+    "domain": "aerospace",
+    "year": 2041,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "A Star's Face, Solved by Strangers",
+    "story_fr": "",
+    "story_en": "A swarm of small collector satellites flying tens of kilometres apart recorded only the arrival times of individual photons from nearby stars, a method called intensity interferometry that tolerates the loose positioning of cheap spacecraft. Turning those timing correlations into a picture means recovering lost phase information, a vast jigsaw puzzle, so the data was released as a public game.",
+    "projected": [],
+    "based_on": [
+      "aerospace_2026_roman_cosmic_cartography",
+      "aerospace_2007_democratized_orbital_hardware"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "Two top-scoring reconstructions of the same star disagreed about whether a dark patch was a real starspot, because the data genuinely supports both, and professional astronomers found themselves debating volunteers as peers. Whether a picture assembled by thousands of hands is an observation or a collective guess remains an open question."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2041: A Star's Face, Solved by Strangers",
+    "scene": "",
+    "image": "/images/domains/aerospace/exhibits/aerospace_2041_star-portraits-by-strangers.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "1,800 collectors with 20 cm apertures, spread over a 90 km baseline, resolved the disc of a Sun-like star 4.4 light-years away into roughly 1,000 elements across.",
+    "memory_note": "I solved my patch of that star on my phone during a night shift, between two patients, and for a few minutes I was the only person alive who had seen it.",
+    "inspiration": "Ready Player One: the mood of a global puzzle hunt in which ordinary players, not experts, crack something hidden; only the mass-participation quest is borrowed."
+  },
+  {
+    "id": "aerospace_2045_the-hour-of-weight",
+    "domain": "aerospace",
+    "year": 2045,
+    "scenario": "likely",
+    "title_fr": "",
+    "title_en": "The Hour of Weight",
+    "story_fr": "",
+    "story_en": "A spinning ring habitat idles at a gentle Mars-like pull, then once a day counter-rotating flywheels spin it up to a full 1 g for exactly one hour while residents lift, run and dance to protect their bones. The hour became the station's central civic ritual.",
+    "projected": [],
+    "based_on": [
+      "aerospace_2020_commercial_human_spaceflight"
+    ],
+    "evolved_from_designs": "",
+    "breakthroughs_needed": [],
+    "limits": [
+      "Skipping an hour was never harmless: bone scans of residents who worked in the weightless hub and missed their weight became a kind of social ledger, and the station's first labour dispute was over who got paid time to be heavy. Newcomers also learned that changing spin rate and the Coriolis effect make for several unpleasant days of dizziness before the inner ear gives in."
+    ],
+    "confidence": "low",
+    "alt_text_fr": "",
+    "alt_text_en": "Imagined scene from 2045: The Hour of Weight",
+    "scene": "",
+    "image": "/images/domains/aerospace/exhibits/aerospace_2045_the-hour-of-weight.webp",
+    "model": null,
+    "image_prompt": "",
+    "image_credit": "AI-generated image (team prompt: milestone-image-generator-prompt.md)",
+    "label": "Memory of the future",
+    "kind": "story",
+    "data_point": "A 223 m radius ring turns at about 1.2 rpm for roughly 0.38 g and at 2.0 rpm for 1 g; each spin-up takes about 20 minutes and uses around 3.7 MWh, mostly recovered on spin-down.",
+    "memory_note": "When the floor got heavy my grandfather, who was born on Earth, would stand up very straight and tell the story about rain, and I was seven and believed weight was a kind of magic.",
+    "inspiration": "The Expanse: the theme of bodies shaped by the gravity they grew up in, and the politics of who gets to be strong; no factions or technologies borrowed."
+  }
+]

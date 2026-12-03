@@ -1,0 +1,846 @@
+[
+  {
+    "domain": "robotics",
+    "metric": "industrial robots installed per year",
+    "entity": "China",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2011,
+        "value": 23000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2012,
+        "value": 23000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2013,
+        "value": 37000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2014,
+        "value": 57000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2015,
+        "value": 69000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2016,
+        "value": 97000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2017,
+        "value": 156000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2018,
+        "value": 155000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2019,
+        "value": 148000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2020,
+        "value": 178000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2021,
+        "value": 268000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2022,
+        "value": 290000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2023,
+        "value": 276000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2024,
+        "value": 295000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots installed per year",
+    "entity": "Germany",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2011,
+        "value": 20000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2012,
+        "value": 18000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2013,
+        "value": 18000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2014,
+        "value": 20000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2015,
+        "value": 20000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2016,
+        "value": 20000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2017,
+        "value": 21000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2018,
+        "value": 27000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2019,
+        "value": 22000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2020,
+        "value": 22000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2021,
+        "value": 24000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2022,
+        "value": 26000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2023,
+        "value": 28000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2024,
+        "value": 27000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots installed per year",
+    "entity": "Japan",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2011,
+        "value": 28000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2012,
+        "value": 29000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2013,
+        "value": 25000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2014,
+        "value": 29000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2015,
+        "value": 35000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2016,
+        "value": 39000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2017,
+        "value": 46000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2018,
+        "value": 55000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2019,
+        "value": 50000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2020,
+        "value": 39000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2021,
+        "value": 47000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2022,
+        "value": 50000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2023,
+        "value": 46000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2024,
+        "value": 45000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots installed per year",
+    "entity": "South Korea",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2011,
+        "value": 26000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2012,
+        "value": 19000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2013,
+        "value": 21000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2014,
+        "value": 25000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2015,
+        "value": 38000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2016,
+        "value": 41000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2017,
+        "value": 40000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2018,
+        "value": 38000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2019,
+        "value": 33000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2020,
+        "value": 31000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2021,
+        "value": 31000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2022,
+        "value": 32000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2023,
+        "value": 31000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2024,
+        "value": 31000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots installed per year",
+    "entity": "United States",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2011,
+        "value": 21000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2012,
+        "value": 22000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2013,
+        "value": 24000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2014,
+        "value": 26000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2015,
+        "value": 28000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2016,
+        "value": 31000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2017,
+        "value": 33000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2018,
+        "value": 40000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2019,
+        "value": 33000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2020,
+        "value": 31000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2021,
+        "value": 35000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2022,
+        "value": 40000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2023,
+        "value": 38000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2024,
+        "value": 34000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots installed per year",
+    "entity": "World",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2012,
+        "value": 159000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2013,
+        "value": 178000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2014,
+        "value": 221000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2015,
+        "value": 254000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2016,
+        "value": 304000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2017,
+        "value": 400000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2018,
+        "value": 423000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2019,
+        "value": 387000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2020,
+        "value": 390000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2021,
+        "value": 526000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2022,
+        "value": 553000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2023,
+        "value": 541000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      },
+      {
+        "year": 2024,
+        "value": 542000,
+        "source": "https://ourworldindata.org/grapher/annual-industrial-robots-installed"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "professional service robots installed per year",
+    "entity": "Agriculture",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2021,
+        "value": 7000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2022,
+        "value": 8000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2023,
+        "value": 20000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2024,
+        "value": 19000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "professional service robots installed per year",
+    "entity": "Hospitality",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2021,
+        "value": 11000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2022,
+        "value": 25000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2023,
+        "value": 54000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2024,
+        "value": 42000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "professional service robots installed per year",
+    "entity": "Medical and healthcare",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2021,
+        "value": 10000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2022,
+        "value": 9000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2023,
+        "value": 6000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2024,
+        "value": 17000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "professional service robots installed per year",
+    "entity": "Professional cleaning",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2021,
+        "value": 6000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2022,
+        "value": 7000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2023,
+        "value": 12000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2024,
+        "value": 26000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "professional service robots installed per year",
+    "entity": "Transportation and logistics",
+    "unit": "robots",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2021,
+        "value": 60000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2022,
+        "value": 86000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2023,
+        "value": 113000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      },
+      {
+        "year": 2024,
+        "value": 103000,
+        "source": "https://ourworldindata.org/grapher/annual-professional-service-robots-installed-by-area"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots in operation per 1,000 employees",
+    "entity": "China",
+    "unit": "robots per 1,000 employees",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2023,
+        "value": 14.2,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      },
+      {
+        "year": 2024,
+        "value": 16.6,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots in operation per 1,000 employees",
+    "entity": "France",
+    "unit": "robots per 1,000 employees",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2023,
+        "value": 18.6,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      },
+      {
+        "year": 2024,
+        "value": 19.5,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots in operation per 1,000 employees",
+    "entity": "Germany",
+    "unit": "robots per 1,000 employees",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2023,
+        "value": 42.9,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      },
+      {
+        "year": 2024,
+        "value": 44.9,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots in operation per 1,000 employees",
+    "entity": "Japan",
+    "unit": "robots per 1,000 employees",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2023,
+        "value": 41.9,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      },
+      {
+        "year": 2024,
+        "value": 44.6,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots in operation per 1,000 employees",
+    "entity": "South Korea",
+    "unit": "robots per 1,000 employees",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2023,
+        "value": 101.2,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      },
+      {
+        "year": 2024,
+        "value": 122,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "industrial robots in operation per 1,000 employees",
+    "entity": "United States",
+    "unit": "robots per 1,000 employees",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2023,
+        "value": 29.5,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      },
+      {
+        "year": 2024,
+        "value": 30.7,
+        "source": "https://ourworldindata.org/grapher/industrial-robots-in-operation-per-1000-employees"
+      }
+    ]
+  },
+  {
+    "domain": "robotics",
+    "metric": "robotics research papers on arXiv per year",
+    "entity": "World",
+    "unit": "papers",
+    "better_when": "higher",
+    "note": "2026 is incomplete (pulled 2026-12-03)",
+    "points": [
+      {
+        "year": 2006,
+        "value": 35,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2007,
+        "value": 97,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2008,
+        "value": 67,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2009,
+        "value": 66,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2010,
+        "value": 71,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2011,
+        "value": 118,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2012,
+        "value": 160,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2013,
+        "value": 204,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2014,
+        "value": 274,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2015,
+        "value": 370,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2016,
+        "value": 782,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2017,
+        "value": 1260,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2018,
+        "value": 1842,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2019,
+        "value": 2861,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2020,
+        "value": 3972,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2021,
+        "value": 4701,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2022,
+        "value": 5216,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2023,
+        "value": 6753,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2024,
+        "value": 8650,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2025,
+        "value": 10565,
+        "source": "https://arxiv.org/list/cs.RO"
+      },
+      {
+        "year": 2026,
+        "value": 16188,
+        "source": "https://arxiv.org/list/cs.RO",
+        "note": "partial year: count up to 2026-12-03 (arxiv.org/list/cs.RO/2026)"
+      }
+    ]
+  }
+]

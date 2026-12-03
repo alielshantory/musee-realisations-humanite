@@ -1,0 +1,260 @@
+[
+  {
+    "domain": "energy",
+    "metric": "solar and wind share of global electricity",
+    "entity": "World",
+    "unit": "%",
+    "better_when": "higher",
+    "points": [
+      {
+        "year": 2006,
+        "value": 0.74,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2007,
+        "value": 0.91,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2008,
+        "value": 1.16,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2009,
+        "value": 1.48,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2010,
+        "value": 1.78,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2011,
+        "value": 2.29,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2012,
+        "value": 2.78,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2013,
+        "value": 3.31,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2014,
+        "value": 3.81,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2015,
+        "value": 4.52,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2016,
+        "value": 5.21,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2017,
+        "value": 6.23,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2018,
+        "value": 6.97,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2019,
+        "value": 7.9,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2020,
+        "value": 9.15,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2021,
+        "value": 10.3,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2022,
+        "value": 11.9,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2023,
+        "value": 13.43,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2024,
+        "value": 15.04,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      },
+      {
+        "year": 2025,
+        "value": 17.28,
+        "source": "https://ourworldindata.org/grapher/share-of-electricity-production-from-solar-and-wind",
+        "note": "Ember (2026) and Energy Institute Statistical Review (2026), processed by OWID"
+      }
+    ]
+  },
+  {
+    "domain": "energy",
+    "metric": "global CO2 emissions from fossil fuels and industry",
+    "entity": "World",
+    "unit": "billion tonnes CO2",
+    "better_when": "lower",
+    "points": [
+      {
+        "year": 2006,
+        "value": 30.57,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2007,
+        "value": 31.52,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2008,
+        "value": 32.05,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2009,
+        "value": 31.51,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2010,
+        "value": 33.32,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2011,
+        "value": 34.51,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2012,
+        "value": 34.92,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2013,
+        "value": 35.27,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2014,
+        "value": 35.52,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2015,
+        "value": 35.49,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2016,
+        "value": 35.49,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2017,
+        "value": 36.07,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2018,
+        "value": 36.86,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2019,
+        "value": 37.06,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2020,
+        "value": 35.1,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2021,
+        "value": 36.89,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2022,
+        "value": 37.47,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2023,
+        "value": 38.14,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2024,
+        "value": 38.65,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      },
+      {
+        "year": 2025,
+        "value": 39.0,
+        "source": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+        "note": "Global Carbon Budget (2026), processed by OWID; excludes land-use change"
+      }
+    ]
+  }
+]

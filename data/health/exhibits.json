@@ -1,0 +1,69 @@
+[
+  {
+    "id": "vaccin-cancer-personnalise", "kind": "story", "domain": "health", "year": 2029, "scenario": "likely",
+    "slug": "vaccin-cancer-personnalise",
+    "title_en": "The cancer vaccine made for one person", "title_fr": "Le vaccin anticancer fait pour une seule personne",
+    "story_en": "In 2029, the first personalised mRNA vaccines against skin cancer were approved. Doctors read the DNA of a patient's tumour, and six weeks later a vaccine made for that tumour alone arrived at the hospital. It taught the body to recognise the cancer cells and attack them if they came back.",
+    "story_fr": "En 2029, les premiers vaccins à ARN messager personnalisés contre le cancer de la peau sont autorisés. Les médecins lisent l'ADN de la tumeur d'un patient, et six semaines plus tard un vaccin fait pour cette seule tumeur arrive à l'hôpital. Il apprend au corps à reconnaître les cellules cancéreuses et à les attaquer si elles reviennent.",
+    "memory_note": "My vaccine had my name printed on the vial. Nobody else in the world could use it.",
+    "memory_note_fr": "Mon vaccin avait mon nom imprimé sur le flacon. Personne d'autre au monde ne pouvait l'utiliser.",
+    "based_on": ["hea-2020-vaccins-arnm", "hea-2006-gardasil"],
+    "limits": [], "breakthroughs_needed": [], "projected": [], "confidence": "low",
+    "image_file": null,
+    "alt_text_en": "", "alt_text_fr": ""
+  },
+  {
+    "id": "miroir-tension", "kind": "story", "domain": "health", "year": 2032, "scenario": "likely",
+    "slug": "miroir-tension",
+    "title_en": "The kitchen mirror that takes your blood pressure", "title_fr": "Le miroir de cuisine qui prend la tension",
+    "story_en": "By 2032, many kitchens had a mirror that measured blood pressure while you made your morning coffee. A soft cuff checked it once a day, and the mirror showed the number next to your reflection. If it stayed too high for a week, it suggested a call with your doctor. High blood pressure, once called the silent killer, was rarely silent any more.",
+    "story_fr": "En 2032, beaucoup de cuisines ont un miroir qui mesure la tension pendant qu'on prépare son café du matin. Un brassard souple la vérifie une fois par jour, et le miroir affiche le chiffre à côté de notre reflet. Si elle reste trop haute pendant une semaine, il propose un appel avec le médecin. L'hypertension, qu'on appelait le tueur silencieux, ne l'est presque plus.",
+    "memory_note": "124 over 78, every morning, next to my face. My grandfather never knew his.",
+    "memory_note_fr": "12/7,8 tous les matins, à côté de mon visage. Mon grand-père n'a jamais connu la sienne.",
+    "based_on": ["hea-2011-tensiometre-connecte", "hea-2025-alerte-hypertension", "hea-2014-apple-health"],
+    "limits": [], "breakthroughs_needed": [], "projected": [], "confidence": "low",
+    "image_file": "exhibit_images/miroir-tension.png",
+    "image_credit": "Image générée par IA (équipe santé)",
+    "alt_text_en": "A man in his kitchen looks at a mirror that shows 124/78 mmHg", "alt_text_fr": "Un homme dans sa cuisine regarde un miroir qui affiche 124/78 mmHg"
+  },
+  {
+    "id": "therapie-genique-une-injection", "kind": "story", "domain": "health", "year": 2036, "scenario": "likely",
+    "slug": "therapie-genique-une-injection",
+    "title_en": "Gene therapy in a single injection", "title_fr": "La thérapie génique en une seule piqûre",
+    "story_en": "In 2036, editing a faulty gene no longer meant weeks in hospital. A single injection carried the CRISPR tools straight to the liver or the blood, and patients went home the same day. Sickle cell disease and several inherited heart conditions became curable, and public health systems started to pay for it.",
+    "story_fr": "En 2036, corriger un gène défaillant ne demande plus des semaines d'hôpital. Une seule piqûre apporte les outils CRISPR directement au foie ou au sang, et les patients rentrent chez eux le jour même. La drépanocytose et plusieurs maladies cardiaques héréditaires deviennent guérissables, et l'Assurance Maladie commence à les rembourser.",
+    "memory_note": "One injection, one afternoon. My mother had spent her whole life in and out of hospital for the same disease.",
+    "memory_note_fr": "Une piqûre, un après-midi. Ma mère avait passé toute sa vie à l'hôpital pour la même maladie.",
+    "based_on": ["hea-2012-crispr", "hea-2023-casgevy"],
+    "limits": [], "breakthroughs_needed": [], "projected": [], "confidence": "low",
+    "image_file": null,
+    "alt_text_en": "", "alt_text_fr": ""
+  },
+  {
+    "id": "robot-soins", "kind": "story", "domain": "health", "year": 2040, "scenario": "likely",
+    "slug": "robot-soins",
+    "title_en": "The care robot guided by the nurse", "title_fr": "Le robot de soins guidé par l'infirmière",
+    "story_en": "By 2040, hospital wards had robot arms that changed dressings and took blood with a steady hand. They never worked alone: a nurse guided each move, and the robot took on the repetitive gestures. Nurses had more time to talk with patients, and fewer back injuries at the end of a long shift.",
+    "story_fr": "En 2040, les services hospitaliers ont des bras robotisés qui changent les pansements et font les prises de sang d'une main sûre. Ils ne travaillent jamais seuls : une infirmière guide chaque geste, et le robot prend en charge les gestes répétitifs. Les soignants ont plus de temps pour parler aux patients, et moins de maux de dos en fin de garde.",
+    "memory_note": "The robot held the bandage. The nurse held my hand.",
+    "memory_note_fr": "Le robot tenait le pansement. L'infirmière me tenait la main.",
+    "based_on": ["hea-2018-idx-dr", "hea-2024-neuralink"],
+    "limits": [], "breakthroughs_needed": [], "projected": [], "confidence": "low",
+    "image_file": "exhibit_images/robot-soins.png",
+    "image_credit": "Image générée par IA (équipe santé)",
+    "alt_text_en": "A nurse guides a robot arm putting a dressing on a patient's arm", "alt_text_fr": "Une infirmière guide un bras robotisé qui pose un pansement sur le bras d'une patiente"
+  },
+  {
+    "id": "jumeau-numerique", "kind": "story", "domain": "health", "year": 2046, "scenario": "likely",
+    "slug": "jumeau-numerique",
+    "title_en": "Your digital twin", "title_fr": "Votre jumeau numérique",
+    "story_en": "In 2046, every patient who wanted one had a digital twin: a model of their body built from their genes, their blood tests and twenty years of data from their watch. Before any treatment, doctors tried it on the twin first and picked the medicine and the dose that worked best for that one person.",
+    "story_fr": "En 2046, chaque patient qui le souhaite a un jumeau numérique : un modèle de son corps construit à partir de ses gènes, de ses analyses de sang et de vingt ans de données de sa montre. Avant tout traitement, les médecins l'essaient d'abord sur le jumeau et choisissent le médicament et la dose qui marchent le mieux pour cette personne-là.",
+    "memory_note": "My twin tried three medicines before I took one. It got sick so I didn't have to.",
+    "memory_note_fr": "Mon jumeau a essayé trois médicaments avant que j'en prenne un. Il a été malade pour que je ne le sois pas.",
+    "based_on": ["hea-2020-alphafold", "hea-2007-23andme", "hea-2022-mon-espace-sante"],
+    "limits": [], "breakthroughs_needed": [], "projected": [], "confidence": "low",
+    "image_file": null,
+    "alt_text_en": "", "alt_text_fr": ""
+  }
+]
